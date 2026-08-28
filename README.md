@@ -1,5 +1,5 @@
-# KPMS — [Demo pubblica] (https://pecoraroamal.github.io/KPMS-DEMO/)
-
+# KPMS — Demo pubblica
+[LINK](https://pecoraroamal.github.io/KPMS-DEMO/)
 Vetrina statica di KPMS, la mia app personale "all-in-one" per organizzare vita quotidiana e finanze: postit, promemoria, note, citazioni, calendario, attività con cronometro, allenamento (schede/esercizi/sessioni), obiettivi, pasti, conti, transazioni e investimenti.
 
 Questa demo mostra **com'è fatta e cosa sa fare** l'app, senza backend e senza dati reali:
