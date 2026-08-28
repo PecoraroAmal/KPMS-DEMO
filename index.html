@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KPMS — Demo pubblica</title>
+<link rel="icon" type="image/png" href="icon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="icon/favicon.svg">
+<link rel="shortcut icon" href="icon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="icon/apple-touch-icon.png">
+<meta name="theme-color" content="#b6812f">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="kpms-demo-banner">Demo pubblica di KPMS — tutti i dati sono di esempio, nessuna modifica viene salvata davvero.</div>
+
+<div class="kpms-app">
+  <nav class="kpms-sidebar">
+    <div class="kpms-sidebar__moduli">
+      <button type="button" class="kpms-sidebar__voce kpms-sidebar__voce--attiva" data-sezione="sezione-panoramica" title="Panoramica" onclick="mostraSezione('sezione-panoramica')"><i class="fa-solid fa-house"></i></button>
+      <button type="button" class="kpms-sidebar__voce" data-sezione="sezione-organizzazione" title="Organizzazione" onclick="mostraSezione('sezione-organizzazione')"><i class="fa-solid fa-folder-open"></i></button>
+      <button type="button" class="kpms-sidebar__voce" data-sezione="sezione-calendario" title="Calendario" onclick="mostraSezione('sezione-calendario')"><i class="fa-solid fa-calendar-days"></i></button>
+      <button type="button" class="kpms-sidebar__voce" data-sezione="sezione-attivita" title="Attività" onclick="mostraSezione('sezione-attivita')"><i class="fa-solid fa-stopwatch"></i></button>
+      <button type="button" class="kpms-sidebar__voce" data-sezione="sezione-allenamento" title="Allenamento" onclick="mostraSezione('sezione-allenamento')"><i class="fa-solid fa-dumbbell"></i></button>
+      <button type="button" class="kpms-sidebar__voce" data-sezione="sezione-obiettivi" title="Obiettivi" onclick="mostraSezione('sezione-obiettivi')"><i class="fa-solid fa-bullseye"></i></button>
+      <button type="button" class="kpms-sidebar__voce" data-sezione="sezione-pasti" title="Pasti" onclick="mostraSezione('sezione-pasti')"><i class="fa-solid fa-utensils"></i></button>
+      <button type="button" class="kpms-sidebar__voce" data-sezione="sezione-opere" title="Opere" onclick="mostraSezione('sezione-opere')"><i class="fa-solid fa-clapperboard"></i></button>
+      <button type="button" class="kpms-sidebar__voce" data-sezione="sezione-finanze" title="Finanze" onclick="mostraSezione('sezione-finanze')"><i class="fa-solid fa-wallet"></i></button>
+    </div>
+  </nav>
+
+  <main class="kpms-content">
+
+    <!-- ===================== PANORAMICA ===================== -->
+    <div id="sezione-panoramica" class="kpms-sezione">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Panoramica</h1>
+          <p class="kpms-view-header__sottotitolo">Un colpo d'occhio su tutto.</p>
+        </div>
+      </div>
+      <div class="kpms-panoramica">
+        <div class="kpms-panoramica__col--stretta">
+          <button type="button" class="kpms-card kpms-card--link" onclick="mostraSezione('sezione-organizzazione')">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Organizzazione</span><span class="kpms-card__link">Vedi tutto</span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Rinnovo assicurazione auto</span><span class="kpms-riga__coda">03/09</span></div>
+          </button>
+          <button type="button" class="kpms-card kpms-card--link" onclick="mostraSezione('sezione-opere')">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Opere</span><span class="kpms-card__link">Vedi tutto</span></div>
+            <div style="display:flex;gap:12px;align-items:center">
+              <div class="kpms-poster" style="width:46px;flex:none"><img src="https://image.tmdb.org/t/p/w500/WzFHnJY44uDERER0xi1jOdoafT.jpg" alt="Castlevania"></div>
+              <div>
+                <div style="font-weight:700;font-size:13.5px">Castlevania</div>
+                <span class="kpms-badge kpms-badge--accento">Cartone</span>
+              </div>
+            </div>
+          </button>
+          <button type="button" class="kpms-card kpms-card--link" onclick="mostraSezione('sezione-allenamento')">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Allenamento</span><span class="kpms-card__link">Vedi tutto</span></div>
+            <div>
+              <div style="font-weight:700;font-size:13.5px">Panca piana</div>
+              <span class="kpms-riga__coda" style="display:block;margin-top:2px">24/08/2026 09:10</span>
+              <span class="kpms-badge kpms-badge--accento" style="margin-top:8px">3 sessioni questa settimana</span>
+            </div>
+          </button>
+        </div>
+        <div class="kpms-panoramica__col--larga">
+          <button type="button" class="kpms-card kpms-card--link" onclick="mostraSezione('sezione-finanze')">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Finanze</span><span class="kpms-card__link">Vedi tutto</span></div>
+            <div class="kpms-cifre" style="font-size:24px;font-weight:700">4.650,32&nbsp;€</div>
+          </button>
+          <button type="button" class="kpms-card kpms-card--link" onclick="mostraSezione('sezione-calendario')">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Calendario</span><span class="kpms-card__link">Vedi tutto</span></div>
+            <div class="kpms-riga">
+              <span style="width:32px;flex:none;color:var(--accent);font-weight:700;font-size:15px">01</span>
+              <span class="kpms-riga__principale">Allenamento in palestra</span>
+            </div>
+          </button>
+        </div>
+        <div class="kpms-panoramica__col--stretta">
+          <button type="button" class="kpms-card kpms-card--link" onclick="mostraSezione('sezione-attivita')">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Attività</span><span class="kpms-card__link">Vedi tutto</span></div>
+            <p class="kpms-stato-vuoto" style="margin:0">Nessuna sessione in corso.</p>
+          </button>
+          <button type="button" class="kpms-card kpms-card--link" onclick="mostraSezione('sezione-obiettivi')">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Obiettivi</span><span class="kpms-card__link">Vedi tutto</span></div>
+            <div>
+              <div style="font-weight:700;font-size:13.5px;margin-bottom:8px">Leggere 12 libri quest'anno</div>
+              <div class="kpms-barra">
+                <div class="kpms-barra__etichetta"><span>Avanzamento</span><span class="kpms-cifre" style="font-weight:700">42%</span></div>
+                <div class="kpms-barra__binario"><div class="kpms-barra__riempimento" style="width:42%;background:var(--accent)"></div></div>
+              </div>
+            </div>
+          </button>
+          <button type="button" class="kpms-card kpms-card--link" onclick="mostraSezione('sezione-pasti')">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Pasti</span><span class="kpms-card__link">Vedi tutto</span></div>
+            <div class="kpms-riga" style="border-top:none;padding:0">
+              <span class="kpms-badge kpms-badge--successo">Pranzo</span>
+              <span class="kpms-riga__principale">Pasta al pomodoro e insalata mista</span>
+              <span class="kpms-riga__coda">13:15</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== ORGANIZZAZIONE ===================== -->
+    <div id="sezione-organizzazione" class="kpms-sezione kpms-vista--nascosta">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Organizzazione</h1>
+          <p class="kpms-view-header__sottotitolo">Postit, promemoria, note e citazioni.</p>
+        </div>
+        <button type="button" class="kpms-btn-add" title="Aggiungi" onclick="apriModaleAttivo('organizzazione','modale-postit')"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <nav class="kpms-tabs">
+        <button type="button" class="kpms-tab kpms-tab--attiva" data-gruppo="organizzazione" data-target="org-riepilogo" onclick="mostraSottoscheda('organizzazione','org-riepilogo')">Riepilogo</button>
+        <button type="button" class="kpms-tab" data-gruppo="organizzazione" data-target="org-postit" onclick="mostraSottoscheda('organizzazione','org-postit')">Postit</button>
+        <button type="button" class="kpms-tab" data-gruppo="organizzazione" data-target="org-promemoria" onclick="mostraSottoscheda('organizzazione','org-promemoria')">Promemoria</button>
+        <button type="button" class="kpms-tab" data-gruppo="organizzazione" data-target="org-note" onclick="mostraSottoscheda('organizzazione','org-note')">Note</button>
+        <button type="button" class="kpms-tab" data-gruppo="organizzazione" data-target="org-citazioni" onclick="mostraSottoscheda('organizzazione','org-citazioni')">Citazioni</button>
+      </nav>
+
+      <div id="org-riepilogo" class="kpms-sottoscheda" data-gruppo="organizzazione">
+        <p class="kpms-stato-vuoto">1 postit, 1 promemoria, 1 nota, 1 citazione salvati in questa demo.</p>
+      </div>
+
+      <div id="org-postit" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="organizzazione">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px">
+          <div style="background:color-mix(in srgb, #6a5a8a 20%, var(--surface));border:1px solid var(--border);border-radius:var(--raggio-card);padding:16px;height:150px;display:flex;flex-direction:column;gap:4px;position:relative">
+            <div style="position:absolute;top:10px;right:10px;display:flex;gap:2px">
+              <button type="button" class="btn btn-link btn-sm" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-link btn-sm text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            </div>
+            <strong style="font-size:13px;padding-right:40px">Idea: creare un all-in-one</strong>
+            <span style="font-size:12px;color:var(--text-muted)">Un'unica app per note, calendario, finanze e allenamento. Chiamarla KPMS.</span>
+            <span style="border:1px solid var(--border);border-radius:var(--raggio-badge);padding:2px 8px;font-size:10px;text-transform:uppercase;align-self:flex-start;margin-top:auto">Idee</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="org-promemoria" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="organizzazione">
+        <div class="kpms-card">
+          <div class="kpms-riga">
+            <span class="kpms-riga__principale">Rinnovo assicurazione auto<span class="kpms-riga__secondario" style="display:block">Confrontare almeno due preventivi prima di rinnovare.</span></span>
+            <span class="kpms-badge kpms-badge--neutro">Personale</span>
+            <span class="kpms-riga__coda">03/09/2026</span>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+            <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="org-note" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="organizzazione">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px">
+          <div style="background:color-mix(in srgb, #6f8fb6 20%, var(--surface));border:1px solid var(--border);border-radius:var(--raggio-card);padding:16px;height:150px;display:flex;flex-direction:column;gap:4px;position:relative">
+            <div style="position:absolute;top:10px;right:10px;display:flex;gap:2px">
+              <button type="button" class="btn btn-link btn-sm" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-link btn-sm text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            </div>
+            <strong style="font-size:13px;padding-right:40px">Appunti riunione team</strong>
+            <span style="font-size:12px;color:var(--text-muted)">Decisioni prese: nuova release il 15, priorità al modulo notifiche.</span>
+            <span style="border:1px solid var(--border);border-radius:var(--raggio-badge);padding:2px 8px;font-size:10px;text-transform:uppercase;align-self:flex-start;margin-top:auto">Lavoro</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="org-citazioni" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="organizzazione">
+        <div class="kpms-card">
+          <div class="kpms-riga">
+            <span class="kpms-riga__principale">«Il modo migliore per prevedere il futuro è crearlo.»<span class="kpms-riga__secondario" style="display:block">— Peter Drucker</span></span>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+            <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== CALENDARIO ===================== -->
+    <div id="sezione-calendario" class="kpms-sezione kpms-vista--nascosta">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Calendario</h1>
+          <p class="kpms-view-header__sottotitolo">Agosto 2026</p>
+        </div>
+        <button type="button" class="kpms-btn-add" title="Aggiungi" onclick="apriModale('modale-evento')"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="kpms-calendario">
+        <div class="kpms-calendario__griglia kpms-card">
+          <div class="kpms-calendario__intestazione">
+            <button type="button" class="kpms-calendario__nav" onclick="azioneFinta(event)"><i class="fa-solid fa-chevron-left" style="font-size:11px"></i></button>
+            <span class="kpms-calendario__mese-titolo">Agosto 2026</span>
+            <button type="button" class="kpms-calendario__nav" onclick="azioneFinta(event)"><i class="fa-solid fa-chevron-right" style="font-size:11px"></i></button>
+          </div>
+          <div class="kpms-calendario__giorni-settimana">
+            <span>Lun</span><span>Mar</span><span>Mer</span><span>Gio</span><span>Ven</span><span>Sab</span><span>Dom</span>
+          </div>
+          <div class="kpms-calendario__griglia-giorni" id="calendario-griglia"></div>
+        </div>
+        <div class="kpms-calendario__laterale">
+          <div class="kpms-card mb-3">
+            <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Prossimi eventi</span></div>
+            <div class="kpms-riga">
+              <span class="kpms-riga__coda" style="width:38px;flex:none;color:var(--accent);font-weight:700">01</span>
+              <span class="kpms-riga__principale" role="button" onclick="apriModale('modale-evento')">Allenamento in palestra<span class="kpms-riga__secondario" style="display:block">Palestra FitClub</span></span>
+              <span class="kpms-riga__coda">18:00</span>
+              <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash" style="font-size:11px"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== ATTIVITÀ ===================== -->
+    <div id="sezione-attivita" class="kpms-sezione kpms-vista--nascosta">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Attività</h1>
+          <p class="kpms-view-header__sottotitolo">Avvia e ferma il cronometro, consulta lo storico delle sessioni.</p>
+        </div>
+        <button type="button" class="kpms-btn-add" title="Aggiungi" onclick="apriModale('modale-attivita')"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div class="kpms-card mb-2">
+        <div role="button" onclick="toggleDettaglio('attivita-dettaglio')" class="d-flex flex-wrap align-items-center justify-content-between gap-3" style="cursor:pointer">
+          <div class="d-flex align-items-center gap-3">
+            <div>
+              <div style="font-size:13.5px;font-weight:700">Studio</div>
+              <span style="font-size:10px;font-weight:600;color:var(--text-faint);text-transform:uppercase;letter-spacing:.04em;border:1px solid var(--border);border-radius:var(--raggio-badge);padding:2px 8px">Routine</span>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <button type="button" title="Avvia" onclick="azioneFinta(event)" style="width:36px;height:36px;border-radius:50%;border:none;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center">
+              <i class="fa-solid fa-play"></i>
+            </button>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+            <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            <i class="fa-solid fa-chevron-down" style="color:var(--text-faint);font-size:12px"></i>
+          </div>
+        </div>
+        <div id="attivita-dettaglio" class="mt-3 pt-3 kpms-vista--nascosta" style="border-top:1px solid var(--border)">
+          <div class="mb-3" style="display:flex;gap:8px">
+            <div style="flex:none;width:34px;height:160px;display:flex;flex-direction:column;justify-content:space-between;font-size:10.5px;color:var(--text-faint);text-align:right">
+              <span>65</span><span>35</span>
+            </div>
+            <svg viewBox="0 0 100 160" preserveAspectRatio="none" style="flex:1;min-width:0;height:160px;display:block">
+              <path id="grafico-attivita-path" d="" fill="none" stroke="var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke"></path>
+            </svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;margin-left:42px;font-size:10.5px;color:var(--text-faint);margin-top:4px;margin-bottom:16px">
+            <span>05/08</span><span>12/08</span><span>19/08</span><span>26/08</span>
+          </div>
+          <div class="kpms-card__titolo mb-2">Sessioni recenti</div>
+          <div class="kpms-riga"><span class="kpms-riga__principale">26/08/2026 07:10</span><span class="kpms-riga__coda">01:05:00</span><button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)"><i class="fa-solid fa-pen"></i></button><button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)"><i class="fa-solid fa-trash"></i></button></div>
+          <div class="kpms-riga"><span class="kpms-riga__principale">19/08/2026 07:20</span><span class="kpms-riga__coda">00:35:00</span><button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)"><i class="fa-solid fa-pen"></i></button><button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)"><i class="fa-solid fa-trash"></i></button></div>
+          <div class="kpms-riga"><span class="kpms-riga__principale">12/08/2026 07:05</span><span class="kpms-riga__coda">00:55:00</span><button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)"><i class="fa-solid fa-pen"></i></button><button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)"><i class="fa-solid fa-trash"></i></button></div>
+          <div class="kpms-riga"><span class="kpms-riga__principale">05/08/2026 07:15</span><span class="kpms-riga__coda">00:40:00</span><button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)"><i class="fa-solid fa-pen"></i></button><button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)"><i class="fa-solid fa-trash"></i></button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== ALLENAMENTO ===================== -->
+    <div id="sezione-allenamento" class="kpms-sezione kpms-vista--nascosta">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Allenamento</h1>
+          <p class="kpms-view-header__sottotitolo">Schede, esercizi e log delle sessioni svolte.</p>
+        </div>
+        <button type="button" class="kpms-btn-add" title="Aggiungi" onclick="apriModaleAttivo('allenamento','modale-scheda')"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <nav class="kpms-tabs">
+        <button type="button" class="kpms-tab kpms-tab--attiva" data-gruppo="allenamento" data-target="all-riepilogo" onclick="mostraSottoscheda('allenamento','all-riepilogo')">Riepilogo</button>
+        <button type="button" class="kpms-tab" data-gruppo="allenamento" data-target="all-schede" onclick="mostraSottoscheda('allenamento','all-schede')">Schede</button>
+        <button type="button" class="kpms-tab" data-gruppo="allenamento" data-target="all-esercizi" onclick="mostraSottoscheda('allenamento','all-esercizi')">Esercizi</button>
+        <button type="button" class="kpms-tab" data-gruppo="allenamento" data-target="all-sessioni" onclick="mostraSottoscheda('allenamento','all-sessioni')">Sessioni</button>
+      </nav>
+
+      <div id="all-riepilogo" class="kpms-sottoscheda" data-gruppo="allenamento">
+        <div class="kpms-card">
+          <div id="heatmap-allenamento"></div>
+          <div class="kpms-heatmap__legenda">
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:#5f7a5c"></span>Palestra</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="all-schede" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="allenamento">
+        <div class="kpms-card mb-2">
+          <div role="button" onclick="toggleDettaglio('scheda-dettaglio')" class="d-flex flex-wrap align-items-center justify-content-between gap-3" style="cursor:pointer">
+            <div>
+              <div style="font-weight:700;font-size:14px">Scheda Full Body <span class="kpms-badge kpms-badge--accento">Attiva</span></div>
+              <span class="kpms-riga__secondario">01/07/2026 – 30/09/2026 · Palestra</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+              <i class="fa-solid fa-chevron-down" style="color:var(--text-faint);font-size:12px"></i>
+            </div>
+          </div>
+          <div id="scheda-dettaglio" class="mt-3 pt-3 kpms-vista--nascosta" style="border-top:1px solid var(--border)">
+            <div class="kpms-card__titolo mb-2" style="font-size:11px;text-transform:uppercase;color:var(--text-faint)">Lunedì</div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Panca piana<span class="kpms-riga__secondario" style="display:block">4 serie × 8 rip. — 60 kg</span></span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Squat<span class="kpms-riga__secondario" style="display:block">4 serie × 10 rip. — 80 kg</span></span></div>
+            <div class="kpms-card__titolo mb-2 mt-3" style="font-size:11px;text-transform:uppercase;color:var(--text-faint)">Mercoledì</div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Stacco da terra<span class="kpms-riga__secondario" style="display:block">3 serie × 5 rip. — 100 kg</span></span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Trazioni<span class="kpms-riga__secondario" style="display:block">3 serie × 8 rip.</span></span></div>
+            <div class="kpms-card__titolo mb-2 mt-3" style="font-size:11px;text-transform:uppercase;color:var(--text-faint)">Venerdì</div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Military press<span class="kpms-riga__secondario" style="display:block">4 serie × 8 rip. — 35 kg</span></span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Affondi<span class="kpms-riga__secondario" style="display:block">3 serie × 12 rip. — 20 kg</span></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="all-esercizi" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="allenamento">
+        <div class="kpms-card">
+          <div class="kpms-riga">
+            <span class="kpms-riga__principale">Panca piana<span class="kpms-riga__secondario" style="display:block">Distensioni su panca piana con bilanciere.</span></span>
+            <span class="kpms-badge kpms-badge--accento">Palestra</span>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+            <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="all-sessioni" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="allenamento">
+        <div class="kpms-card">
+          <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Scheda Full Body</span></div>
+          <div role="button" onclick="toggleDettaglio('sessione-dettaglio')" class="kpms-riga" style="cursor:pointer">
+            <span class="kpms-riga__principale">Lunedì 24/08/2026</span>
+            <i class="fa-solid fa-chevron-down" style="color:var(--text-faint);font-size:12px"></i>
+          </div>
+          <div id="sessione-dettaglio" class="kpms-vista--nascosta" style="padding:0 0 12px 12px">
+            <div style="font-size:11px;text-transform:uppercase;color:var(--text-faint);margin-bottom:4px">Panca piana</div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Set 1</span><span class="kpms-riga__coda">8 rip. — 60 kg</span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Set 2</span><span class="kpms-riga__coda">8 rip. — 60 kg</span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Set 3</span><span class="kpms-riga__coda">7 rip. — 60 kg</span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Set 4</span><span class="kpms-riga__coda">6 rip. — 60 kg</span></div>
+            <div style="font-size:11px;text-transform:uppercase;color:var(--text-faint);margin:12px 0 4px">Squat</div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Set 1</span><span class="kpms-riga__coda">10 rip. — 80 kg</span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Set 2</span><span class="kpms-riga__coda">10 rip. — 80 kg</span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Set 3</span><span class="kpms-riga__coda">9 rip. — 80 kg</span></div>
+            <div class="kpms-riga"><span class="kpms-riga__principale">Set 4</span><span class="kpms-riga__coda">8 rip. — 80 kg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== OBIETTIVI ===================== -->
+    <div id="sezione-obiettivi" class="kpms-sezione kpms-vista--nascosta">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Obiettivi</h1>
+          <p class="kpms-view-header__sottotitolo">Traguardi personali e avanzamento.</p>
+        </div>
+        <button type="button" class="kpms-btn-add" title="Aggiungi" onclick="apriModale('modale-obiettivo')"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px">
+        <div class="kpms-card" style="position:relative">
+          <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina" style="position:absolute;top:10px;right:10px"><i class="fa-solid fa-trash"></i></button>
+          <strong style="font-size:14px;display:block;padding-right:30px">Leggere 12 libri quest'anno</strong>
+          <span style="font-size:12px;color:var(--text-muted);display:block;margin:6px 0">Un libro al mese, generi misti.</span>
+          <span style="font-size:11.5px;color:var(--text-faint);display:block;margin-bottom:10px">Scadenza 31/12/2026</span>
+          <div class="kpms-barra">
+            <div class="kpms-barra__etichetta"><span>Avanzamento</span><span class="kpms-cifre" style="font-weight:700">42%</span></div>
+            <div class="kpms-barra__binario"><div class="kpms-barra__riempimento" style="width:42%;background:var(--accent)"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== PASTI ===================== -->
+    <div id="sezione-pasti" class="kpms-sezione kpms-vista--nascosta">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Pasti</h1>
+          <p class="kpms-view-header__sottotitolo">Cosa e quando hai mangiato.</p>
+        </div>
+        <button type="button" class="kpms-btn-add" title="Aggiungi" onclick="apriModale('modale-pasto')"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <div style="font-size:11px;font-weight:600;text-transform:uppercase;color:var(--text-faint);letter-spacing:.04em;margin-bottom:8px">Oggi</div>
+      <div class="kpms-card">
+        <div class="kpms-riga">
+          <span class="kpms-badge kpms-badge--successo">Pranzo</span>
+          <span class="kpms-riga__principale">Pasta al pomodoro e insalata mista</span>
+          <span class="kpms-riga__coda">13:15</span>
+          <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+          <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== OPERE ===================== -->
+    <div id="sezione-opere" class="kpms-sezione kpms-vista--nascosta">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Opere</h1>
+          <p class="kpms-view-header__sottotitolo">Cosa guardi e cosa hai già visto.</p>
+        </div>
+        <button type="button" class="kpms-btn-add" title="Aggiungi" onclick="apriModale('modale-opera')"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <nav class="kpms-tabs">
+        <button type="button" class="kpms-tab kpms-tab--attiva" data-gruppo="opere" data-target="opere-riepilogo" onclick="mostraSottoscheda('opere','opere-riepilogo')">Riepilogo</button>
+        <button type="button" class="kpms-tab" data-gruppo="opere" data-target="opere-in-corso" onclick="mostraSottoscheda('opere','opere-in-corso')">In Corso</button>
+        <button type="button" class="kpms-tab" data-gruppo="opere" data-target="opere-da-iniziare" onclick="mostraSottoscheda('opere','opere-da-iniziare')">Da Iniziare</button>
+        <button type="button" class="kpms-tab" data-gruppo="opere" data-target="opere-completate" onclick="mostraSottoscheda('opere','opere-completate')">Completate</button>
+        <button type="button" class="kpms-tab" data-gruppo="opere" data-target="opere-in-pausa" onclick="mostraSottoscheda('opere','opere-in-pausa')">In Pausa</button>
+        <button type="button" class="kpms-tab" data-gruppo="opere" data-target="opere-abbandonate" onclick="mostraSottoscheda('opere','opere-abbandonate')">Abbandonate</button>
+      </nav>
+      <p style="font-size:11px;color:var(--text-faint);margin:4px 0 12px;display:flex;align-items:center;flex-wrap:wrap;gap:6px">
+        <span>I poster sono forniti da</span>
+        <a href="https://www.themoviedb.org/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center">
+          <img src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg" alt="TMDB" style="height:12px">
+        </a>
+        <span>(film/serie) e</span>
+        <a href="https://openlibrary.org/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center">
+          <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" alt="Open Library" style="height:14px">
+        </a>
+        <span>(libri). Questo prodotto usa la API di TMDB ma non è approvato o certificato da TMDB.</span>
+      </p>
+
+      <div id="opere-riepilogo" class="kpms-sottoscheda" data-gruppo="opere">
+        <div class="kpms-card">
+          <div id="heatmap-opere"></div>
+          <div class="kpms-heatmap__legenda">
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:#b6812f"></span>Anime</span>
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:#c9a13f"></span>Cartone</span>
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:#6f8fb6"></span>Film</span>
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:#a25a4a"></span>Libro</span>
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:#6a5a8a"></span>Manga</span>
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:#5f7a5c"></span>Serie TV</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="opere-in-corso" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="opere">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="kpms-poster"><img src="https://image.tmdb.org/t/p/w500/WzFHnJY44uDERER0xi1jOdoafT.jpg" alt="Castlevania"></div>
+            <div>
+              <div style="font-size:13px;font-weight:700">Castlevania</div>
+              <div style="font-size:10px;font-weight:600;color:var(--text-faint);text-transform:uppercase">Cartone</div>
+            </div>
+            <div style="display:flex;gap:4px">
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Segna vista oggi"><i class="fa-solid fa-calendar-check"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Storico visioni"><i class="fa-solid fa-clock-rotate-left"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="opere-da-iniziare" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="opere">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="kpms-poster"><img src="https://covers.openlibrary.org/b/id/8242318-L.jpg" alt="Cuore"></div>
+            <div>
+              <div style="font-size:13px;font-weight:700">Cuore</div>
+              <div style="font-size:10px;font-weight:600;color:var(--text-faint);text-transform:uppercase">Libro</div>
+            </div>
+            <div style="display:flex;gap:4px">
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Segna vista oggi"><i class="fa-solid fa-calendar-check"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Storico visioni"><i class="fa-solid fa-clock-rotate-left"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="kpms-poster"><img src="https://image.tmdb.org/t/p/w500/huxmY6Dmzwpv5Q2hnNft0UMK7vf.jpg" alt="This Is Us"></div>
+            <div>
+              <div style="font-size:13px;font-weight:700">This Is Us</div>
+              <div style="font-size:10px;font-weight:600;color:var(--text-faint);text-transform:uppercase">Serie TV</div>
+            </div>
+            <div style="display:flex;gap:4px">
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Segna vista oggi"><i class="fa-solid fa-calendar-check"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Storico visioni"><i class="fa-solid fa-clock-rotate-left"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="opere-completate" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="opere">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="kpms-poster"><img src="https://image.tmdb.org/t/p/w500/bMKiLh0mES4Uiococ240lbbTGXQ.jpg" alt="Interstellar"></div>
+            <div>
+              <div style="font-size:13px;font-weight:700">Interstellar</div>
+              <div style="font-size:10px;font-weight:600;color:var(--text-faint);text-transform:uppercase">Film</div>
+            </div>
+            <div style="display:flex;gap:4px">
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Segna vista oggi"><i class="fa-solid fa-calendar-check"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Storico visioni"><i class="fa-solid fa-clock-rotate-left"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="kpms-poster"><img src="https://image.tmdb.org/t/p/w500/2pV3XjjwRjevbaHoWH0Z3orOSrL.jpg" alt="Violet Evergarden"></div>
+            <div>
+              <div style="font-size:13px;font-weight:700">Violet Evergarden</div>
+              <div style="font-size:10px;font-weight:600;color:var(--text-faint);text-transform:uppercase">Anime</div>
+            </div>
+            <div style="display:flex;gap:4px">
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Segna vista oggi"><i class="fa-solid fa-calendar-check"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Storico visioni"><i class="fa-solid fa-clock-rotate-left"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="opere-in-pausa" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="opere">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="kpms-poster"><img src="https://image.tmdb.org/t/p/w500/uQEVd09ypPxsihePCBZMGCpDxIw.jpg" alt="Ajin"></div>
+            <div>
+              <div style="font-size:13px;font-weight:700">Ajin</div>
+              <div style="font-size:10px;font-weight:600;color:var(--text-faint);text-transform:uppercase">Manga</div>
+            </div>
+            <div style="display:flex;gap:4px">
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Segna vista oggi"><i class="fa-solid fa-calendar-check"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Storico visioni"><i class="fa-solid fa-clock-rotate-left"></i></button>
+              <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+              <button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="opere-abbandonate" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="opere"><p class="kpms-stato-vuoto">Nessuna opera in questo stato.</p></div>
+    </div>
+
+    <!-- ===================== FINANZE ===================== -->
+    <div id="sezione-finanze" class="kpms-sezione kpms-vista--nascosta">
+      <div class="kpms-view-header">
+        <div>
+          <h1 class="kpms-view-header__titolo">Finanze</h1>
+          <p class="kpms-view-header__sottotitolo">Conti, transazioni, investimenti e previsioni.</p>
+        </div>
+        <button type="button" class="kpms-btn-add" title="Aggiungi" onclick="apriModaleAttivo('finanze','modale-conto')"><i class="fa-solid fa-plus"></i></button>
+      </div>
+      <nav class="kpms-tabs">
+        <button type="button" class="kpms-tab kpms-tab--attiva" data-gruppo="finanze" data-target="fin-riepilogo" onclick="mostraSottoscheda('finanze','fin-riepilogo')">Riepilogo</button>
+        <button type="button" class="kpms-tab" data-gruppo="finanze" data-target="fin-conti" onclick="mostraSottoscheda('finanze','fin-conti')">Conti</button>
+        <button type="button" class="kpms-tab" data-gruppo="finanze" data-target="fin-transazioni" onclick="mostraSottoscheda('finanze','fin-transazioni')">Transazioni</button>
+        <button type="button" class="kpms-tab" data-gruppo="finanze" data-target="fin-trasferimenti" onclick="mostraSottoscheda('finanze','fin-trasferimenti')">Trasferimenti</button>
+        <button type="button" class="kpms-tab" data-gruppo="finanze" data-target="fin-investimenti" onclick="mostraSottoscheda('finanze','fin-investimenti')">Investimenti</button>
+        <button type="button" class="kpms-tab" data-gruppo="finanze" data-target="fin-previsioni" onclick="mostraSottoscheda('finanze','fin-previsioni')">Previsioni e ricorrenti</button>
+      </nav>
+
+      <div id="fin-riepilogo" class="kpms-sottoscheda" data-gruppo="finanze">
+        <div class="kpms-card mb-3">
+          <div class="kpms-card__intestazione"><span class="kpms-card__titolo">Saldo totale</span></div>
+          <div class="kpms-cifre" style="font-size:26px;font-weight:700">4.650,32&nbsp;€</div>
+        </div>
+        <div class="kpms-card">
+          <div id="heatmap-finanze"></div>
+          <div class="kpms-heatmap__legenda">
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:var(--heatmap-entrata)"></span>Entrate</span>
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:var(--heatmap-uscita)"></span>Uscite</span>
+            <span class="kpms-heatmap__legenda-voce"><span class="kpms-heatmap__legenda-pallino" style="background:var(--heatmap-investimento)"></span>Investimenti</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="fin-conti" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="finanze">
+        <div class="kpms-card">
+          <div class="kpms-riga">
+            <span class="kpms-riga__principale">Conto corrente</span>
+            <span class="kpms-cifre" style="font-weight:700">1.450,32&nbsp;€</span>
+            <span class="kpms-badge kpms-badge--accento">Attivo</span>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Chiudi conto"><i class="fa-solid fa-lock"></i></button>
+          </div>
+          <div class="kpms-riga">
+            <span class="kpms-riga__principale">Conto risparmio</span>
+            <span class="kpms-cifre" style="font-weight:700">3.200,00&nbsp;€</span>
+            <span class="kpms-badge kpms-badge--accento">Attivo</span>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Chiudi conto"><i class="fa-solid fa-lock"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="fin-transazioni" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="finanze">
+        <div class="d-flex gap-2 mb-3 flex-wrap">
+          <select class="form-select form-select-sm" style="width:auto" onchange="azioneFinta(event)"><option>Tutte le categorie</option><option>Cibo</option></select>
+          <select class="form-select form-select-sm" style="width:auto" onchange="azioneFinta(event)"><option>Tutti i conti</option><option>Conto corrente</option><option>Conto risparmio</option></select>
+          <select class="form-select form-select-sm" style="width:auto" onchange="azioneFinta(event)"><option>Tutti i tipi</option><option>Entrate</option><option>Uscite</option></select>
+        </div>
+        <div class="kpms-card">
+          <table class="kpms-cifre" style="width:100%;font-size:13px">
+            <thead><tr style="color:var(--text-faint);font-size:11px;text-transform:uppercase"><th style="text-align:left;padding:6px">Data</th><th style="text-align:left;padding:6px">Categoria</th><th style="text-align:left;padding:6px">Nota</th><th style="text-align:left;padding:6px">Conto</th><th style="text-align:right;padding:6px">Importo</th><th></th></tr></thead>
+            <tbody>
+              <tr>
+                <td style="padding:6px">27/08/2026</td>
+                <td style="padding:6px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#a25a4a;margin-right:6px"></span>Cibo</td>
+                <td style="padding:6px">Spesa settimanale</td>
+                <td style="padding:6px">Conto corrente</td>
+                <td style="padding:6px;text-align:right;color:var(--danger);font-weight:700">−35,50&nbsp;€</td>
+                <td style="padding:6px;white-space:nowrap">
+                  <button type="button" class="btn btn-sm btn-link" onclick="azioneFinta(event)"><i class="fa-solid fa-pen"></i></button>
+                  <button type="button" class="btn btn-sm btn-link text-danger" onclick="azioneFinta(event)"><i class="fa-solid fa-trash"></i></button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="fin-trasferimenti" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="finanze">
+        <div class="kpms-card">
+          <div class="kpms-riga">
+            <span class="kpms-riga__principale">Accantonamento mensile<span class="kpms-riga__secondario" style="display:block">Conto corrente → Conto risparmio</span></span>
+            <span class="kpms-cifre" style="font-weight:700">200,00&nbsp;€</span>
+            <span class="kpms-riga__coda">01/08/2026</span>
+            <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="fin-investimenti" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="finanze">
+        <div class="kpms-card">
+          <div class="kpms-riga">
+            <span class="kpms-riga__principale">ETF World MSCI<span class="kpms-riga__secondario" style="display:block">ETF · Conto corrente · prezzo unitario 95,20&nbsp;€ · obiettivo 110,00&nbsp;€</span></span>
+            <span class="kpms-cifre" style="font-weight:700">500,00&nbsp;€</span>
+            <button type="button" class="btn btn-outline-secondary btn-sm" onclick="azioneFinta(event)">Liquida</button>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="fin-previsioni" class="kpms-sottoscheda kpms-vista--nascosta" data-gruppo="finanze">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:16px">
+          <div class="kpms-card"><div class="kpms-card__titolo">Saldo attuale</div><div class="kpms-cifre" style="font-size:19px;font-weight:700">4.650,32&nbsp;€</div></div>
+          <div class="kpms-card"><div class="kpms-card__titolo">Saldo previsto</div><div class="kpms-cifre" style="font-size:19px;font-weight:700">4.820,00&nbsp;€</div></div>
+          <div class="kpms-card"><div class="kpms-card__titolo">Entrate previste</div><div class="kpms-cifre" style="font-size:19px;font-weight:700;color:var(--success)">350,00&nbsp;€</div></div>
+          <div class="kpms-card"><div class="kpms-card__titolo">Uscite previste</div><div class="kpms-cifre" style="font-size:19px;font-weight:700;color:var(--danger)">180,00&nbsp;€</div></div>
+          <div class="kpms-card"><div class="kpms-card__titolo">Uscita media mensile</div><div class="kpms-cifre" style="font-size:19px;font-weight:700;color:var(--danger)">210,00&nbsp;€</div></div>
+        </div>
+        <div class="kpms-card mb-3">
+          <div class="kpms-card__titolo mb-2">Andamento saldo previsto</div>
+          <svg viewBox="0 0 100 160" preserveAspectRatio="none" style="width:100%;height:160px;display:block">
+            <path id="grafico-previsioni-path" d="" fill="none" stroke="var(--success)" stroke-width="1.5" vector-effect="non-scaling-stroke"></path>
+          </svg>
+        </div>
+        <div class="kpms-card">
+          <div class="kpms-card__titolo mb-2">Transazioni ricorrenti</div>
+          <div class="kpms-riga">
+            <span class="kpms-riga__principale">Netflix<span class="kpms-riga__secondario" style="display:block">Ogni mese il 5</span></span>
+            <span class="kpms-cifre" style="font-weight:700;color:var(--danger)">−12,99&nbsp;€</span>
+            <span class="kpms-riga__coda">4 occorrenze — impatto −51,96&nbsp;€</span>
+            <button type="button" class="btn btn-link" onclick="azioneFinta(event)" title="Modifica"><i class="fa-solid fa-pen"></i></button>
+            <button type="button" class="btn btn-link text-danger" onclick="azioneFinta(event)" title="Elimina"><i class="fa-solid fa-trash"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- ===================== TOAST ===================== -->
+<div class="kpms-demo-toast" id="demo-toast"></div>
+
+<!-- ===================== MODALI FINTI ===================== -->
+<div class="modal-backdrop fade" id="demo-backdrop" style="display:none" onclick="document.querySelectorAll('.modal.show').forEach(function(m){chiudiModale(m.id)})"></div>
+
+<div class="modal fade" id="modale-postit">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a postit</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-postit')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-postit')" novalidate>
+          <div class="mb-3"><label class="form-label">Titolo</label><input type="text" class="form-control" value="Idea: creare un all-in-one"></div>
+          <div class="mb-3"><label class="form-label">Descrizione</label><textarea class="form-control" rows="3">Un'unica app per note, calendario, finanze e allenamento. Chiamarla KPMS.</textarea></div>
+          <div class="mb-3"><label class="form-label">Tag</label><select class="form-select"><option>— seleziona —</option><option selected>Idee</option><option>Personale</option><option>Lavoro</option></select></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-postit" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-promemoria">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a promemoria</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-promemoria')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-promemoria')" novalidate>
+          <div class="mb-3"><label class="form-label">Titolo</label><input type="text" class="form-control" value="Rinnovo assicurazione auto"></div>
+          <div class="mb-3"><label class="form-label">Descrizione</label><textarea class="form-control" rows="3">Confrontare almeno due preventivi prima di rinnovare.</textarea></div>
+          <div class="mb-3"><label class="form-label">Tag</label><select class="form-select"><option>— seleziona —</option><option selected>Personale</option><option>Idee</option><option>Lavoro</option></select></div>
+          <div class="mb-3"><label class="form-label">Scadenza</label><input type="datetime-local" class="form-control" value="2026-09-03T09:00"></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-promemoria" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-nota">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a nota</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-nota')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-nota')" novalidate>
+          <div class="mb-3"><label class="form-label">Titolo</label><input type="text" class="form-control" value="Appunti riunione team"></div>
+          <div class="mb-3"><label class="form-label">Contenuto</label><textarea class="form-control" rows="3">Decisioni prese: nuova release il 15, priorità al modulo notifiche.</textarea></div>
+          <div class="mb-3"><label class="form-label">Tag</label><select class="form-select"><option>— seleziona —</option><option selected>Lavoro</option><option>Idee</option><option>Personale</option></select></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-nota" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-citazione">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a citazione</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-citazione')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-citazione')" novalidate>
+          <div class="mb-3"><label class="form-label">Testo</label><textarea class="form-control" rows="3">Il modo migliore per prevedere il futuro è crearlo.</textarea></div>
+          <div class="mb-3"><label class="form-label">Autore</label><input type="text" class="form-control" value="Peter Drucker"></div>
+          <div class="mb-3"><label class="form-label">Fonte</label><input type="text" class="form-control" placeholder="Fonte"></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-citazione" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-evento">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a evento</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-evento')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-evento')" novalidate>
+          <div class="mb-3"><label class="form-label">Titolo</label><input type="text" class="form-control" value="Allenamento in palestra"></div>
+          <div class="mb-3"><label class="form-label">Luogo</label><input type="text" class="form-control" value="Palestra FitClub"></div>
+          <div class="mb-3"><label class="form-label">Inizio</label><input type="datetime-local" class="form-control" value="2026-08-04T18:00"></div>
+          <div class="mb-3"><label class="form-label">Fine</label><input type="datetime-local" class="form-control" value="2026-08-04T19:00"></div>
+          <div class="mb-3"><label class="form-label">Ricorrenza</label><select class="form-select"><option>Mai</option><option>Giornaliera</option><option selected>Settimanale</option><option>Mensile</option><option>Annuale</option></select></div>
+          <div class="mb-3"><label class="form-label">Categoria</label><select class="form-select"><option>— seleziona —</option><option selected>Sport</option></select></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-evento" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-attivita">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a attività</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-attivita')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-attivita')" novalidate>
+          <div class="mb-3"><label class="form-label">Nome</label><input type="text" class="form-control" value="Studio"></div>
+          <div class="mb-3"><label class="form-label">Categoria</label><select class="form-select"><option selected>Routine</option><option>Progetto</option></select></div>
+          <div class="mb-3"><label class="form-label">Categoria allenamento</label><select class="form-select"><option selected>— seleziona —</option><option>Palestra</option></select></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-attivita" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-scheda">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a scheda</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-scheda')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-scheda')" novalidate>
+          <div class="mb-3"><label class="form-label">Nome</label><input type="text" class="form-control" value="Scheda Full Body"></div>
+          <div class="mb-3"><label class="form-label">Data inizio</label><input type="date" class="form-control" value="2026-07-01"></div>
+          <div class="mb-3"><label class="form-label">Data fine</label><input type="date" class="form-control" value="2026-09-30"></div>
+          <div class="mb-3"><label class="form-label">Categoria</label><select class="form-select"><option selected>Palestra</option></select></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-scheda" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-esercizio">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a esercizio</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-esercizio')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-esercizio')" novalidate>
+          <div class="mb-3"><label class="form-label">Nome</label><input type="text" class="form-control" value="Panca piana"></div>
+          <div class="mb-3"><label class="form-label">Descrizione</label><textarea class="form-control" rows="3">Distensioni su panca piana con bilanciere.</textarea></div>
+          <div class="mb-3"><label class="form-label">Categoria</label><select class="form-select"><option selected>Palestra</option></select></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-esercizio" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-sessione-allenamento">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuova sessione</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-sessione-allenamento')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-sessione-allenamento')" novalidate>
+          <div class="mb-3"><label class="form-label">Scheda</label><select class="form-select"><option selected>Scheda Full Body</option></select></div>
+          <div class="mb-3"><label class="form-label">Data</label><input type="date" class="form-control" value="2026-08-24"></div>
+          <p style="font-size:12px;color:var(--text-muted)">Gli esercizi pianificati per il giorno scelto vengono precompilati automaticamente (clonati dalla scheda) — qui è solo un'anteprima statica.</p>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-sessione-allenamento" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-obiettivo">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a obiettivo</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-obiettivo')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-obiettivo')" novalidate>
+          <div class="mb-3"><label class="form-label">Nome</label><input type="text" class="form-control" value="Leggere 12 libri quest'anno"></div>
+          <div class="mb-3"><label class="form-label">Descrizione</label><textarea class="form-control" rows="3">Un libro al mese, generi misti.</textarea></div>
+          <div class="mb-3"><label class="form-label">Scadenza</label><input type="date" class="form-control" value="2026-12-31"></div>
+          <div class="mb-3"><label class="form-label">Avanzamento (%)</label><input type="number" class="form-control" value="42"></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-obiettivo" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-pasto">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a pasto</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-pasto')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-pasto')" novalidate>
+          <div class="mb-3"><label class="form-label">Tipo</label><select class="form-select"><option>Colazione</option><option selected>Pranzo</option><option>Cena</option><option>Spuntino</option></select></div>
+          <div class="mb-3"><label class="form-label">Descrizione</label><textarea class="form-control" rows="3">Pasta al pomodoro e insalata mista</textarea></div>
+          <div class="mb-3"><label class="form-label">Data e ora</label><input type="datetime-local" class="form-control" value="2026-08-28T13:15"></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-pasto" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-opera">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a opera</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-opera')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-opera')" novalidate>
+          <div class="mb-3"><label class="form-label">Nome</label><input type="text" class="form-control" value="Castlevania"></div>
+          <div class="mb-3"><label class="form-label">Categoria</label><select class="form-select"><option>Film</option><option>Serie TV</option><option>Anime</option><option selected>Cartone</option><option>Manga</option><option>Libro</option></select></div>
+          <div class="mb-3"><label class="form-label">Stato</label><select class="form-select"><option>Da Iniziare</option><option selected>In Corso</option><option>Completato</option><option>In Pausa</option><option>Abbandonato</option></select></div>
+          <div class="mb-3"><label class="form-label">Voto</label><input type="number" step="0.5" class="form-control" placeholder="Da 0 a 10"></div>
+          <div class="mb-3"><label class="form-label">Copertina (URL)</label><input type="text" class="form-control" value="https://image.tmdb.org/t/p/w500/WzFHnJY44uDERER0xi1jOdoafT.jpg"></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-opera" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-conto">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a conto</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-conto')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-conto')" novalidate>
+          <div class="mb-3"><label class="form-label">Nome</label><input type="text" class="form-control" value="Conto corrente"></div>
+          <div class="mb-3"><label class="form-label">Saldo iniziale</label><input type="number" step="0.01" class="form-control" value="1450.32"></div>
+          <div class="form-check mb-2"><input type="checkbox" class="form-check-input" checked><label class="form-check-label">Partecipa ai saveback</label></div>
+          <div class="form-check mb-3"><input type="checkbox" class="form-check-input" checked><label class="form-check-label">Partecipa agli arrotondamenti</label></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-conto" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-transazione">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a transazione</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-transazione')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-transazione')" novalidate>
+          <div class="mb-3"><label class="form-label">Data</label><input type="datetime-local" class="form-control" value="2026-08-27T19:32"></div>
+          <div class="mb-3"><label class="form-label">Importo</label><input type="number" step="0.01" class="form-control" value="-35.50"></div>
+          <div class="mb-3"><label class="form-label">Categoria</label><select class="form-select"><option selected>Cibo</option></select></div>
+          <div class="mb-3"><label class="form-label">Conto</label><select class="form-select"><option selected>Conto corrente</option><option>Conto risparmio</option></select></div>
+          <div class="mb-3"><label class="form-label">Nota</label><input type="text" class="form-control" value="Spesa settimanale"></div>
+          <div class="form-check mb-3"><input type="checkbox" class="form-check-input"><label class="form-check-label">È una previsione</label></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-transazione" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-trasferimento">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a trasferimento</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-trasferimento')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-trasferimento')" novalidate>
+          <div class="mb-3"><label class="form-label">Data</label><input type="datetime-local" class="form-control" value="2026-08-01T08:00"></div>
+          <div class="mb-3"><label class="form-label">Importo</label><input type="number" step="0.01" class="form-control" value="200"></div>
+          <div class="mb-3"><label class="form-label">Da conto</label><select class="form-select"><option selected>Conto corrente</option><option>Conto risparmio</option></select></div>
+          <div class="mb-3"><label class="form-label">A conto</label><select class="form-select"><option>Conto corrente</option><option selected>Conto risparmio</option></select></div>
+          <div class="mb-3"><label class="form-label">Nota</label><input type="text" class="form-control" value="Accantonamento mensile"></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-trasferimento" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-investimento">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a investimento</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-investimento')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-investimento')" novalidate>
+          <div class="mb-3"><label class="form-label">Strumento</label><input type="text" class="form-control" value="ETF World MSCI"></div>
+          <div class="mb-3"><label class="form-label">Tipo di investimento</label><select class="form-select"><option selected>ETF</option></select></div>
+          <div class="mb-3"><label class="form-label">Conto</label><select class="form-select"><option selected>Conto corrente</option><option>Conto risparmio</option></select></div>
+          <div class="mb-3"><label class="form-label">Prezzo unitario</label><input type="number" step="0.0001" class="form-control" value="95.20"></div>
+          <div class="mb-3"><label class="form-label">Totale investito</label><input type="number" step="0.01" class="form-control" value="500"></div>
+          <div class="mb-3"><label class="form-label">Prezzo obiettivo</label><input type="number" step="0.0001" class="form-control" value="110"></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-investimento" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modale-transazione-ricorrente">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title" style="font-size:16px">Nuovo/a transazione ricorrente</h5><button type="button" class="btn-close" onclick="chiudiModale('modale-transazione-ricorrente')"></button></div>
+      <div class="modal-body">
+        <form onsubmit="return formFinto(event,'msg-transazione-ricorrente')" novalidate>
+          <div class="mb-3"><label class="form-label">Nome</label><input type="text" class="form-control" value="Netflix"></div>
+          <div class="mb-3"><label class="form-label">Importo</label><input type="number" step="0.01" class="form-control" value="-12.99"></div>
+          <div class="mb-3"><label class="form-label">Categoria</label><select class="form-select"><option selected>Abbonamento</option></select></div>
+          <div class="mb-3"><label class="form-label">Conto</label><select class="form-select"><option selected>Conto corrente</option><option>Conto risparmio</option></select></div>
+          <div class="mb-3"><label class="form-label">Frequenza</label><select class="form-select"><option>Giornaliera</option><option selected>Mensile</option><option>Semestrale</option><option>Annuale</option></select></div>
+          <div class="mb-3"><label class="form-label">Giorno del mese (1-31)</label><input type="number" class="form-control" value="5"></div>
+          <div class="d-flex justify-content-end gap-2 mt-3"><button type="submit" class="btn" style="background:var(--accent);border-color:var(--accent);color:#fff">Crea</button></div>
+          <div id="msg-transazione-ricorrente" class="invalid-feedback d-none" style="text-align:right">Form finto, non fa nulla.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+  (function () {
+    inizializzaIcone()
+
+    var annoDemo = 2026
+    var oggiChiave = '2026-08-28'
+
+    // Opere: qualche giornata di visione sparsa nell'anno, colorata per
+    // categoria come nell'app reale (stessi colori esatti già usati per le
+    // categorie in api/src/migrate.ts).
+    var colorOpere = {
+      '2026-01-12': '#6f8fb6', // Film
+      '2026-02-20': '#b6812f', // Anime
+      '2026-03-15': '#5f7a5c', // Serie TV
+      '2026-04-02': '#c9a13f', // Cartone
+      '2026-05-18': '#6f8fb6', // Film
+      '2026-06-09': '#6a5a8a', // Manga
+      '2026-07-22': '#b6812f', // Anime
+      '2026-08-03': '#5f7a5c', // Serie TV
+      '2026-08-04': '#5f7a5c', // Serie TV
+      '2026-08-05': '#5f7a5c', // Serie TV
+      '2026-08-17': '#a25a4a', // Libro
+    }
+    generaHeatmap('heatmap-opere', 'Heatmap visioni', annoDemo, colorOpere, oggiChiave)
+
+    // Allenamento: pattern lunedì/mercoledì/venerdì da luglio a oggi.
+    var colorAllenamento = {}
+    for (var mese = 6; mese <= 7; mese++) {
+      var ultimo = new Date(annoDemo, mese + 1, 0).getDate()
+      for (var g = 1; g <= ultimo; g++) {
+        var giorno = new Date(annoDemo, mese, g).getDay()
+        if (giorno === 1 || giorno === 3 || giorno === 5) {
+          var chiave = annoDemo + '-' + String(mese + 1).padStart(2, '0') + '-' + String(g).padStart(2, '0')
+          if (chiave <= oggiChiave) colorAllenamento[chiave] = '#5f7a5c'
+        }
+      }
+    }
+    generaHeatmap('heatmap-allenamento', 'Heatmap allenamenti', annoDemo, colorAllenamento, oggiChiave)
+
+    // Finanze: stipendio il 1 di ogni mese (entrata), un paio di uscite
+    // ricorrenti, due investimenti nell'anno.
+    var colorFinanze = {}
+    for (var m = 0; m <= 7; m++) {
+      var giornoMese = String(m + 1).padStart(2, '0')
+      var chiave1 = annoDemo + '-' + giornoMese + '-01'
+      if (chiave1 <= oggiChiave) colorFinanze[chiave1] = 'var(--heatmap-entrata)'
+      var chiave2 = annoDemo + '-' + giornoMese + '-15'
+      if (chiave2 <= oggiChiave) colorFinanze[chiave2] = 'var(--heatmap-uscita)'
+      var chiave3 = annoDemo + '-' + giornoMese + '-27'
+      if (chiave3 <= oggiChiave) colorFinanze[chiave3] = 'var(--heatmap-uscita)'
+    }
+    colorFinanze['2026-03-10'] = 'var(--heatmap-investimento)'
+    colorFinanze['2026-06-15'] = 'var(--heatmap-investimento)'
+    generaHeatmap('heatmap-finanze', 'Heatmap', annoDemo, colorFinanze, oggiChiave)
+
+    // Calendario: agosto 2026 (mese indice 7), evento ricorrente settimanale
+    // ogni martedì (04, 11, 18, 25 — la prossima occorrenza, 01/09, è oltre
+    // la griglia visibile e compare solo nella lista "Prossimi eventi").
+    var eventiCalendario = {
+      '2026-08-04': ['#5f7a5c'],
+      '2026-08-11': ['#5f7a5c'],
+      '2026-08-18': ['#5f7a5c'],
+      '2026-08-25': ['#5f7a5c'],
+    }
+    generaCalendario('calendario-griglia', 2026, 7, eventiCalendario, oggiChiave)
+
+    // Grafici a linea (stessa formula di LineChart.tsx/BalanceLineChart.tsx).
+    document.getElementById('grafico-attivita-path').setAttribute('d', pathLinea([40, 55, 35, 65], 160))
+    document.getElementById('grafico-previsioni-path').setAttribute('d', pathLinea([1450, 1600, 1550, 1800, 1750], 160))
+
+    // Le heatmap generate qui sopra creano a runtime i propri bottoni
+    // prev/next (icone chevron via innerHTML, dopo la prima chiamata a
+    // inizializzaIcone() a inizio file): si richiama per convertire anche
+    // quelle, la funzione è idempotente sugli <i> già sostituiti.
+    inizializzaIcone()
+  })()
+</script>
+
+</body>
+</html>
